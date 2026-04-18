@@ -4,7 +4,7 @@ export const schoolData = {
   description: 'A premier educational institution dedicated to fostering academic excellence, character development, and holistic growth.',
   phone: '+1 (555) 123-4567',
   email: 'info@brightfuture.edu',
-  whatsapp: '5551234567',
+  whatsapp: '2348166212274',
   address: '123 Education Lane, Knowledge City, KC 12345',
   motto: 'Excellence, Integrity, Innovation',
 };
